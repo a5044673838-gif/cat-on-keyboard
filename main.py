@@ -221,7 +221,7 @@ def draw_head(d):
     line(d, [(694, 372), (608, 344)], INK, 14)
     # nose and tiny "o" mouth of denial
     d.polygon(pts([(488, 566), (536, 566), (512, 594)]), fill=PINK,
-          outline=INK, width=sc(5))
+              outline=INK, width=sc(5))
     ellipse(d, (492, 610, 532, 656), (120, 52, 60), outline=INK, width=6)
     # blush
     ellipse(d, (306, 540, 396, 596), (250, 170, 150))
@@ -232,7 +232,7 @@ def draw_head(d):
         line(d, [(632, y0), (772, y1)], (255, 255, 255), 7)
     # one guilty sweat drop
     d.polygon(pts([(762, 330), (724, 408), (800, 408)]),
-          fill=(120, 205, 245), outline=INK, width=sc(5))
+              fill=(120, 205, 245), outline=INK, width=sc(5))
     ellipse(d, (724, 386, 800, 448), (120, 205, 245), outline=INK, width=5)
     return halo
 
